@@ -1,4 +1,4 @@
-## Pieces
+## Piece
 <pre><code>{
   type: 'k' | 'q' | 'r' | 'b' | 'n' | 'p',
   color: 'w' | 'b'
